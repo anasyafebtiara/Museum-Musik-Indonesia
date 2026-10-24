@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran - Museum Musik Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="https://museummusikindonesia.id/wp-content/uploads/2026/05/museummusik-logo1.png"
+             alt="Logo Museum Musik Indonesia">
+    </div>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang MMI</a>
+        <a href="koleksi.html">Koleksi</a>
+        <a href="formulir.html">Formulir</a>
+    </nav>
+</header>
+
+<main>
+    <section class="form-section">
+        <h1>Formulir Pendaftaran Anggota</h1>
+
+        <p>
+            Silakan isi formulir berikut untuk mendaftar sebagai
+            anggota Museum Musik Indonesia.
+        </p>
+
+        <form action="#" method="POST">
+
+            <label for="nama">Nama Lengkap</label>
+            <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Masukkan nama lengkap"
+                required
+            >
+
+            <label for="email">Alamat Email</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="contoh@email.com"
+                required
+            >
+
+            <label for="tanggal">Tanggal Lahir</label>
+            <input
+                type="date"
+                id="tanggal"
+                name="tanggal"
+                required
+            >
+
+            <fieldset>
+                <legend>Kategori Anggota</legend>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="kategori"
+                        value="pelajar"
+                        required
+                    >
+                    Pelajar
+                </label>
+
+                <label>
+                    <input
+                        type="radio"
+                        name="kategori"
+                        value="umum"
+                    >
+                    Umum
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>
+                    Minat Koleksi (boleh memilih lebih dari satu)
+                </legend>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="minat[]"
+                        value="piringan-hitam"
+                    >
+                    Piringan Hitam
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="minat[]"
+                        value="kaset"
+                    >
+                    Kaset
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="minat[]"
+                        value="cd"
+                    >
+                    CD
+                </label>
+
+                <label>
+                    <input
+                        type="checkbox"
+                        name="minat[]"
+                        value="majalah"
+                    >
+                    Majalah Musik
+                </label>
+            </fieldset>
+
+            <label for="media">Media Koleksi Favorit</label>
+            <select id="media" name="media" required>
+                <option value="">-- Pilih Media Koleksi --</option>
+                <option value="piringan-hitam">Piringan Hitam</option>
+                <option value="kaset">Kaset</option>
+                <option value="cd">CD</option>
+                <option value="buku">Buku Musik</option>
+                <option value="majalah">Majalah Musik</option>
+            </select>
+
+            <button type="submit">Daftar Sekarang</button>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Museum Musik Indonesia</p>
+</footer>
+
+</body>
+</html>
