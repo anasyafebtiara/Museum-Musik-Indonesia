@@ -1,0 +1,240 @@
+
+/* =================================
+   HALAMAN TENTANG MUSEUM MUSIK INDONESIA
+================================= */
+
+.tentang-page {
+    position: relative;
+    padding: 45px;
+    color: #3b2923;
+    background-color: #F3E4CE;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+/* =================================
+   BAGIAN PEMBUKA
+================================= */
+
+.tentang-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 55px;
+}
+
+.tentang-hero-text {
+    padding: 20px 0;
+}
+
+.tentang-label {
+    display: inline-block;
+    color: #8b4940;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.tentang-hero h1 {
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.tentang-garis {
+    width: 75px;
+    height: 4px;
+    background-color: #9b6250;
+    margin: 18px 0;
+    border-radius: 5px;
+}
+
+.tentang-hero-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    color: #51413a;
+}
+
+/* GAMBAR PEMBUKA */
+
+.tentang-hero-image {
+    width: 100%;
+}
+
+.tentang-hero-image img {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.tentang-hero-image p {
+    font-size: 12px;
+    color: #765e50;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* =================================
+   INFORMASI MUSEUM
+================================= */
+
+.tentang-profil {
+    margin-bottom: 50px;
+}
+
+.profil-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profil-heading h2 {
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.profil-heading p {
+    color: #66534a;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* KARTU INFORMASI */
+
+.tentang-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    background-color: #fffaf1;
+    border-left: 5px solid #5C1F1F;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(70, 35, 20, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.info-item:hover {
+    transform: translateY(-4px);
+}
+
+.info-item h3 {
+    color: #5C1F1F;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.info-item p {
+    color: #51413a;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* =================================
+   BAGIAN PENUTUP
+================================= */
+
+.tentang-penutup {
+    background-color: #5C1F1F;
+    color: #F3E4CE;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.tentang-penutup h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.tentang-penutup p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.tentang-penutup a {
+    display: inline-block;
+    background-color: #F3E4CE;
+    color: #5C1F1F;
+    padding: 11px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.tentang-penutup a:hover {
+    background-color: #ffffff;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 800px) {
+
+    .tentang-page {
+        padding: 25px;
+    }
+
+    .tentang-hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .tentang-hero h1 {
+        font-size: 30px;
+    }
+
+    .tentang-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 550px) {
+
+    .tentang-page {
+        padding: 18px;
+    }
+
+    .tentang-hero-image img {
+        height: 230px;
+    }
+
+    .profil-heading h2 {
+        font-size: 24px;
+    }
+
+    .info-item {
+        padding: 20px;
+    }
+
+    .tentang-penutup {
+        padding: 25px 18px;
+    }
+
+    .tentang-penutup h2 {
+        font-size: 21px;
+    }
+}

@@ -1,0 +1,9 @@
+# File konfigurasi database
+koneksi.php
+Service/database.php
+
+# File pengujian
+test_koneksi.php
+
+# File sementara
+*.log

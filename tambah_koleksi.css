@@ -1,0 +1,369 @@
+
+/* =====================================
+   HALAMAN TAMBAH KOLEKSI
+===================================== */
+
+.konten-tambah {
+    min-height: 100vh;
+    padding: 45px 7%;
+    background-color: #F3E4CE;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #3D2925;
+    box-sizing: border-box;
+}
+
+/* JUDUL HALAMAN */
+
+.judul-tambah {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.ikon-musik {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    background-color: #5C1F1F;
+    color: #F3E4CE;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+}
+
+.judul-tambah h1 {
+    color: #5C1F1F;
+    font-size: 30px;
+    margin: 0 0 7px;
+}
+
+.judul-tambah p {
+    color: #77635B;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* =====================================
+   FORM TAMBAH KOLEKSI
+===================================== */
+
+.form-tambah {
+    max-width: 900px;
+    margin: 0 auto 55px;
+    padding: 35px 40px;
+    background-color: #FFFDF9;
+    border-radius: 15px;
+    border: 1px solid #E5D3BD;
+    box-shadow: 0 5px 18px rgba(75, 38, 25, 0.08);
+    box-sizing: border-box;
+}
+
+.judul-form {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.judul-form h2 {
+    color: #5C1F1F;
+    font-size: 23px;
+    margin: 0 0 8px;
+}
+
+.judul-form p {
+    color: #88766C;
+    font-size: 14px;
+    margin: 0;
+}
+
+.form-tambah form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.grup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.grup-form label {
+    color: #5C1F1F;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.grup-form input,
+.grup-form select,
+.grup-form textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #D8C5B2;
+    border-radius: 7px;
+    background-color: #FFFEFC;
+    color: #44332D;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.grup-form input:focus,
+.grup-form select:focus,
+.grup-form textarea:focus {
+    border-color: #8B4545;
+    box-shadow: 0 0 0 3px rgba(92, 31, 31, 0.09);
+}
+
+.grup-form input::placeholder,
+.grup-form textarea::placeholder {
+    color: #B5A69B;
+}
+
+/* UPLOAD GAMBAR */
+
+.grup-gambar input {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.grup-gambar small {
+    color: #88766C;
+    font-size: 12px;
+}
+
+/* DESKRIPSI */
+
+.grup-deskripsi {
+    grid-column: 1 / -1;
+}
+
+.grup-form textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* TOMBOL */
+
+.aksi-form {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 12px;
+}
+
+.tombol-simpan,
+.tombol-reset {
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tombol-simpan {
+    background-color: #5C1F1F;
+    color: #FFFFFF;
+    border: 1px solid #5C1F1F;
+}
+
+.tombol-simpan:hover {
+    background-color: #793333;
+}
+
+.tombol-reset {
+    background-color: transparent;
+    color: #5C1F1F;
+    border: 1px solid #5C1F1F;
+}
+
+.tombol-reset:hover {
+    background-color: #F3E4CE;
+}
+
+/* =====================================
+   DAFTAR HASIL KOLEKSI
+===================================== */
+
+.bagian-hasil {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.judul-hasil {
+    margin-bottom: 22px;
+}
+
+.judul-hasil h2 {
+    color: #5C1F1F;
+    font-size: 25px;
+    margin: 0 0 7px;
+}
+
+.judul-hasil p {
+    color: #77635B;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* KARTU KOLEKSI */
+
+.daftar-hasil {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.kartu-hasil {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: #FFFDF9;
+    border: 1px solid #E5D3BD;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(75, 38, 25, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.kartu-hasil:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 17px rgba(75, 38, 25, 0.12);
+}
+
+.gambar-hasil {
+    width: 100%;
+    height: 210px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #F5EEE5;
+}
+
+.gambar-hasil img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.isi-hasil {
+    padding: 18px;
+}
+
+.kategori-hasil {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    background-color: #F1E1D4;
+    color: #713333;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.isi-hasil h3 {
+    color: #5C1F1F;
+    font-size: 17px;
+    margin: 0 0 13px;
+    line-height: 1.4;
+}
+
+.isi-hasil p {
+    color: #77635B;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 6px 0;
+}
+
+.isi-hasil strong {
+    color: #4D3931;
+}
+
+.deskripsi-hasil {
+    padding-top: 10px;
+    margin-top: 12px !important;
+    border-top: 1px solid #E9DCCF;
+}
+
+/* DATA KOSONG */
+
+.hasil-kosong {
+    padding: 45px 20px;
+    text-align: center;
+    background-color: #FFFDF9;
+    border: 1px dashed #CDB7A4;
+    border-radius: 12px;
+}
+
+.ikon-kosong {
+    color: #8B4545;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.hasil-kosong h3 {
+    color: #5C1F1F;
+    margin: 0 0 8px;
+}
+
+.hasil-kosong p {
+    color: #88766C;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+    .daftar-hasil {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .konten-tambah {
+        padding: 30px 5%;
+    }
+
+    .judul-tambah h1 {
+        font-size: 23px;
+    }
+
+    .form-tambah {
+        padding: 25px 20px;
+    }
+
+    .form-tambah form {
+        grid-template-columns: 1fr;
+    }
+
+    .grup-deskripsi {
+        grid-column: auto;
+    }
+
+    .aksi-form {
+        flex-direction: column;
+    }
+
+    .tombol-simpan,
+    .tombol-reset {
+        width: 100%;
+    }
+
+    .daftar-hasil {
+        grid-template-columns: 1fr;
+    }
+
+    .judul-tambah {
+        align-items: flex-start;
+    }
+}

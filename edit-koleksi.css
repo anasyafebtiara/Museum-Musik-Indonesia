@@ -1,0 +1,189 @@
+
+/* ===============================
+   HALAMAN EDIT KOLEKSI
+================================ */
+
+.konten-edit {
+    display: block;
+    width: 100%;
+    min-height: 75vh;
+    padding: 40px 6%;
+    background-color: #F3E4CE;
+    box-sizing: border-box;
+}
+
+/* JUDUL HALAMAN */
+
+.judul-edit {
+    display: block;
+    margin-bottom: 30px;
+}
+
+.judul-edit h1 {
+    margin: 0 0 10px;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 32px;
+}
+
+.judul-edit p {
+    margin: 0;
+    color: #555;
+    font-size: 15px;
+}
+
+/* KARTU FORM */
+
+.form-edit {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 30px;
+    padding: 0 0 30px;
+    background-color: #FFFAF2;
+    border: 1px solid #dfc9ad;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.09);
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* BAGIAN JUDUL FORM */
+
+.form-edit-header {
+    display: block;
+    padding: 22px 30px;
+    margin-bottom: 25px;
+    background-color: #5C1F1F;
+}
+
+.form-edit-header h2 {
+    margin: 0 0 7px;
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.form-edit-header p {
+    margin: 0;
+    color: #F3E4CE;
+    font-size: 14px;
+}
+
+/* FORM INPUT */
+
+.form-edit form {
+    display: block;
+    margin: 0 35px;
+}
+
+.form-edit .grup-form {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.form-edit .grup-form label {
+    display: block;
+    margin-bottom: 9px;
+    color: #5C1F1F;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.form-edit .grup-form input,
+.form-edit .grup-form select {
+    display: block;
+    width: 100%;
+    height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #cbb9a5;
+    border-radius: 6px;
+    background-color: #fff;
+    color: #333;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.form-edit .grup-form input:focus,
+.form-edit .grup-form select:focus {
+    outline: 2px solid #b88d75;
+    border-color: #5C1F1F;
+}
+
+/* TOMBOL */
+
+.form-edit .aksi-edit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid #dfc9ad;
+}
+
+.form-edit .tombol-simpan,
+.form-edit .tombol-kembali {
+    display: inline-block;
+    min-width: 150px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 7px;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.form-edit .tombol-simpan {
+    background-color: #5C1F1F;
+    color: white;
+}
+
+.form-edit .tombol-simpan:hover {
+    background-color: #783333;
+}
+
+.form-edit .tombol-kembali {
+    background-color: #E8D1B5;
+    color: #5C1F1F;
+}
+
+.form-edit .tombol-kembali:hover {
+    background-color: #dcc0a0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .konten-edit {
+        padding: 25px 5%;
+    }
+
+    .judul-edit h1 {
+        font-size: 26px;
+    }
+
+    .form-edit form {
+        margin: 0 18px;
+    }
+
+    .form-edit-header {
+        padding: 20px;
+    }
+
+    .form-edit .aksi-edit {
+        flex-direction: column;
+    }
+
+    .form-edit .tombol-simpan,
+    .form-edit .tombol-kembali {
+        width: 100%;
+    }
+}

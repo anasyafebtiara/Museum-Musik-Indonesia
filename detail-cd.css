@@ -1,0 +1,265 @@
+
+.halaman-cd {
+    background-color: #F3E4CE;
+    min-height: 100vh;
+    padding: 35px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: #333;
+}
+
+/* Bagian detail utama */
+.halaman-cd .detail-koleksi-box {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+    background-color: #fffaf2;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.halaman-cd .detail-image-box img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.halaman-cd .sub-judul {
+    color: #8B5550;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.halaman-cd .detail-content-box h1 {
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.halaman-cd .detail-content-box > p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Informasi koleksi */
+.halaman-cd .detail-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.halaman-cd .info-row {
+    background-color: #F3E4CE;
+    padding: 13px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.halaman-cd .label {
+    color: #80504A;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.halaman-cd .nilai {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Tiga kartu informasi */
+.halaman-cd .bagian-definisi-box {
+    margin-bottom: 30px;
+}
+
+.halaman-cd .info-cd-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.halaman-cd .kartu-info-box {
+    background-color: #fffaf2;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 5px solid #5C1F1F;
+}
+
+.halaman-cd .kartu-info-box h2 {
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.halaman-cd .kartu-info-box p {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* Bagian daftar album */
+.halaman-cd .bagian-contoh-box {
+    background-color: #fffaf2;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.halaman-cd .bagian-contoh-box h2 {
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.halaman-cd .contoh-sub {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.halaman-cd .koleksi-grid-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.halaman-cd .kartu-album-box {
+    background-color: #F3E4CE;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.halaman-cd .wadah-gambar-album {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F3E4CE;
+    overflow: hidden;
+}
+
+.halaman-cd .gambar-album-cd {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.halaman-cd .gambar-pengganti-cd {
+    display: none;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    color: #80504A;
+    font-size: 13px;
+}
+
+.halaman-cd .album-info-text {
+    padding: 15px;
+}
+
+.halaman-cd .penyanyi {
+    color: #8B5550;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.halaman-cd .judul {
+    color: #5C1F1F;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.halaman-cd .tahun {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.halaman-cd .tombol-cari-lagu {
+    display: inline-block;
+    background-color: #5C1F1F;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.halaman-cd .tombol-cari-lagu:hover {
+    background-color: #814040;
+}
+
+/* Tombol kembali */
+.halaman-cd .wrapper-kembali {
+    margin-top: 25px;
+}
+
+.halaman-cd .btn-kembali {
+    display: inline-block;
+    background-color: #5C1F1F;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.halaman-cd .btn-kembali:hover {
+    background-color: #814040;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .halaman-cd .detail-koleksi-box {
+        grid-template-columns: 1fr;
+    }
+
+    .halaman-cd .info-cd-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .halaman-cd .koleksi-grid-box {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .halaman-cd {
+        padding: 18px;
+    }
+
+    .halaman-cd .detail-koleksi-box {
+        padding: 18px;
+    }
+
+    .halaman-cd .detail-image-box img {
+        height: 250px;
+    }
+
+    .halaman-cd .detail-content-box h1 {
+        font-size: 26px;
+    }
+
+    .halaman-cd .detail-info-grid,
+    .halaman-cd .info-cd-grid,
+    .halaman-cd .koleksi-grid-box {
+        grid-template-columns: 1fr;
+    }
+
+    .halaman-cd .bagian-contoh-box {
+        padding: 18px;
+    }
+}

@@ -1,0 +1,312 @@
+
+.kunjungan-main {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto 30px;
+    font-family: inherit;
+}
+
+.kunjungan-title {
+    color: #5C1F1F;
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.kunjungan-sub {
+    color: #555555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.card-waktu,
+.card-jadwal,
+.card-tiket {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 30px;
+    border: 1px solid #F0E6DD;
+}
+
+.card-waktu {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.icon-clock-big {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.card-waktu h3,
+.card-jadwal h3,
+.card-tiket h3 {
+    color: #5C1F1F;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.waktu-info-text {
+    font-size: 14px;
+    color: #444444;
+    margin: 4px 0;
+}
+
+.jam-digital {
+    font-size: 32px;
+    font-weight: bold;
+    color: #5C1F1F;
+    margin-top: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.label-wib {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.card-jadwal {
+    padding: 25px;
+}
+
+.card-jadwal label {
+    font-size: 14px;
+    color: #444444;
+}
+
+.form-group-jadwal {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.select-hari {
+    padding: 10px 14px;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    background-color: #FFFFFF;
+    min-width: 180px;
+}
+
+.select-hari:focus {
+    border-color: #5C1F1F;
+}
+
+.btn-cek {
+    padding: 10px 22px;
+    background-color: #5C1F1F;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-cek:hover {
+    background-color: #431616;
+}
+
+.alert-hasil {
+    margin-top: 20px;
+    padding: 15px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.alert-buka {
+    background-color: #E8F5E9;
+    color: #1B5E20;
+    border-left: 5px solid #2E7D32;
+}
+
+.alert-tutup,
+.alert-error {
+    background-color: #FFEBEE;
+    color: #B71C1C;
+    border-left: 5px solid #C62828;
+}
+
+.alert-info {
+    background-color: #FFF8E1;
+    color: #F57F17;
+    border-left: 5px solid #FBC02D;
+}
+
+.card-tiket p.sub {
+    font-size: 13px;
+    color: #666666;
+    margin-bottom: 18px;
+}
+
+.tabel-tiket-wrapper {
+    overflow-x: auto;
+}
+
+.tabel-tiket {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tabel-tiket th {
+    background-color: #5C1F1F;
+    color: #FFFFFF;
+    text-align: left;
+    padding: 12px 15px;
+    font-weight: bold;
+}
+
+.tabel-tiket th:first-child {
+    border-top-left-radius: 8px;
+}
+
+.tabel-tiket th:last-child {
+    border-top-right-radius: 8px;
+}
+
+.tabel-tiket td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #EEEEEE;
+    color: #333333;
+}
+
+.tabel-tiket tr:last-child td {
+    border-bottom: none;
+}
+
+.badge-harga {
+    display: inline-block;
+    background-color: #F3E5F5;
+    color: #4A148C;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.catatan-keterangan {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+
+    .kunjungan-main {
+        width: 94%;
+    }
+
+    .card-waktu,
+    .card-jadwal,
+    .card-tiket {
+        padding: 20px 15px;
+    }
+
+    .jam-digital {
+        font-size: 26px;
+    }
+
+    .form-group-jadwal {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .select-hari,
+    .btn-cek {
+        width: 100%;
+    }
+}
+
+
+/* MEMBUAT INFORMASI KUNJUNGAN TERSUSUN KE BAWAH */
+
+.kunjungan-main {
+    display: block !important;
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto 30px;
+    box-sizing: border-box;
+}
+
+.kunjungan-main > .card-waktu,
+.kunjungan-main > .card-jadwal,
+.kunjungan-main > .card-tiket {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 30px 0;
+    flex: none !important;
+}
+
+/* Susunan isi kartu jadwal */
+.kunjungan-main .card-jadwal form {
+    display: block !important;
+    width: 100%;
+}
+
+.kunjungan-main .card-jadwal .form-group-jadwal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Susunan isi kartu tiket */
+.kunjungan-main .card-tiket {
+    display: block !important;
+}
+
+.kunjungan-main .card-tiket h3,
+.kunjungan-main .card-tiket p.sub {
+    display: block;
+    width: 100%;
+}
+
+.kunjungan-main .tabel-tiket-wrapper {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.kunjungan-main .tabel-tiket {
+    width: 100%;
+    min-width: 550px;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .kunjungan-main {
+        width: 94%;
+    }
+
+    .kunjungan-main .card-waktu,
+    .kunjungan-main .card-jadwal,
+    .kunjungan-main .card-tiket {
+        width: 100% !important;
+    }
+
+    .kunjungan-main .card-jadwal .form-group-jadwal {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .kunjungan-main .select-hari,
+    .kunjungan-main .btn-cek {
+        width: 100%;
+    }
+}

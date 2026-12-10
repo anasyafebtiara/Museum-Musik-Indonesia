@@ -1,0 +1,429 @@
+
+/* =========================================
+   HALAMAN KOLEKSI MUSEUM MUSIK INDONESIA
+========================================= */
+
+/* PENGATURAN UTAMA */
+.konten-utama {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 7%;
+    box-sizing: border-box;
+    background-color: #F3E4CE;
+    color: #3D2923;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+/* =========================================
+   JUDUL HALAMAN
+========================================= */
+
+.konten-utama .judul-halaman {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 45px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 45px;
+}
+
+.konten-utama .judul-halaman h1 {
+    margin: 0;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    line-height: 1.5;
+}
+
+.konten-utama .judul-halaman p {
+    margin: 0;
+    color: #3D2923;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   BAGIAN KOLEKSI
+========================================= */
+
+.konten-utama .bagian-koleksi {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   FORM PENCARIAN
+========================================= */
+
+.konten-utama .form-pencarian {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+    width: 100%;
+    margin: 0 auto 35px;
+    box-sizing: border-box;
+}
+
+.konten-utama .form-pencarian input {
+    width: 350px;
+    max-width: 65%;
+    padding: 12px 18px;
+    border: 1px solid #B99A7C;
+    border-radius: 25px;
+    outline: none;
+    background-color: #FFFFFF;
+    color: #333333;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.konten-utama .form-pencarian input:focus {
+    border-color: #5C1F1F;
+}
+
+.konten-utama .form-pencarian button,
+.konten-utama .form-pencarian .tombol-reset {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 25px;
+    background-color: #5C1F1F;
+    color: #FFFFFF;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.konten-utama .form-pencarian button:hover,
+.konten-utama .form-pencarian .tombol-reset:hover {
+    background-color: #783333;
+}
+
+/* =========================================
+   GRID KATEGORI KOLEKSI
+========================================= */
+
+.konten-utama .daftar-koleksi {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   KARTU KATEGORI KOLEKSI
+========================================= */
+
+.konten-utama .kartu-koleksi {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(60, 30, 20, 0.12);
+    box-sizing: border-box;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.konten-utama .kartu-koleksi:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(60, 30, 20, 0.18);
+}
+
+.konten-utama .kartu-koleksi img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    margin: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+.konten-utama .isi-kartu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.konten-utama .isi-kartu h2 {
+    margin: 0 0 12px;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 19px;
+}
+
+.konten-utama .isi-kartu p {
+    margin: 0 0 18px;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.konten-utama .isi-kartu a {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 9px 17px;
+    border-radius: 20px;
+    background-color: #5C1F1F;
+    color: #FFFFFF;
+    font-size: 13px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.konten-utama .isi-kartu a:hover {
+    background-color: #783333;
+}
+
+/* =========================================
+   HASIL PENCARIAN
+========================================= */
+
+.konten-utama .hasil-pencarian {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.konten-utama .hasil-pencarian h2 {
+    display: block;
+    width: 100%;
+    margin: 0 0 8px;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.konten-utama .hasil-pencarian > p {
+    display: block;
+    width: 100%;
+    margin: 0 0 22px;
+    color: #3D2923;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* GRID HASIL PENCARIAN */
+
+.konten-utama .hasil-pencarian-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    margin: 0;
+    align-items: stretch;
+    box-sizing: border-box;
+}
+
+/* KARTU HASIL PENCARIAN */
+
+.konten-utama .hasil-koleksi-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #E2D5C5;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 10px rgba(60, 30, 20, 0.10);
+    box-sizing: border-box;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.konten-utama .hasil-koleksi-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 16px rgba(60, 30, 20, 0.15);
+}
+
+/* FOTO HASIL PENCARIAN */
+
+.konten-utama .hasil-koleksi-card > img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    margin: 0 auto;
+    padding: 10px;
+    object-fit: contain;
+    object-position: center center;
+    background-color: #F5EEE5;
+    box-sizing: border-box;
+}
+
+/* INFORMASI HASIL PENCARIAN */
+
+.konten-utama .hasil-koleksi-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.konten-utama .hasil-koleksi-info h3 {
+    margin: 12px 0;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+.konten-utama .hasil-koleksi-info p {
+    margin: 7px 0;
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* LABEL KATEGORI */
+
+.konten-utama .hasil-kategori {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #F3E4CE;
+    color: #5C1F1F;
+    font-size: 13px;
+}
+
+/* LINK LIHAT KOLEKSI */
+
+.konten-utama .hasil-koleksi-info a {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: auto;
+    padding-top: 12px;
+    color: #5C1F1F;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.konten-utama .hasil-koleksi-info a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   PESAN JIKA KOLEKSI TIDAK DITEMUKAN
+========================================= */
+
+.konten-utama .pesan-kosong {
+    grid-column: 1 / -1;
+    padding: 35px 20px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.konten-utama .pesan-kosong h2 {
+    margin-bottom: 12px;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+}
+
+.konten-utama .pesan-kosong p {
+    color: #444444;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.konten-utama .hasil-pencarian .pesan-kosong {
+    padding: 25px;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media screen and (max-width: 900px) {
+
+    .konten-utama .daftar-koleksi {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .konten-utama .hasil-pencarian-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .konten-utama .judul-halaman {
+        gap: 25px;
+    }
+
+}
+
+/* =========================================
+   RESPONSIVE HP
+========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .konten-utama {
+        padding: 30px 5%;
+    }
+
+    .konten-utama .judul-halaman {
+        display: block;
+        margin-bottom: 30px;
+    }
+
+    .konten-utama .judul-halaman h1 {
+        margin-bottom: 12px;
+        font-size: 27px;
+    }
+
+    .konten-utama .judul-halaman p {
+        font-size: 14px;
+    }
+
+    .konten-utama .form-pencarian {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .konten-utama .form-pencarian input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .konten-utama .daftar-koleksi {
+        grid-template-columns: 1fr;
+    }
+
+    .konten-utama .hasil-pencarian-container {
+        grid-template-columns: 1fr;
+    }
+
+    .konten-utama .kartu-koleksi img {
+        height: 220px;
+    }
+
+    .konten-utama .hasil-koleksi-card > img {
+        height: 230px;
+    }
+
+    .konten-utama .hasil-pencarian h2 {
+        font-size: 26px;
+    }
+
+}

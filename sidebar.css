@@ -1,0 +1,260 @@
+
+/* =================================
+   LAYOUT UTAMA
+================================= */
+
+.layout-sidebar {
+    display: block;
+    width: 100%;
+    min-height: auto;
+}
+
+.konten-utama {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* =================================
+   TOMBOL HAMBURGER
+================================= */
+
+.menu-toggle {
+    display: block;
+    background: transparent;
+    border: none;
+    color: #F3E8D8;
+    font-size: 29px;
+    cursor: pointer;
+    padding: 5px 8px;
+    line-height: 1;
+    transition: 0.3s;
+}
+
+.menu-toggle:hover {
+    color: #D8B78C;
+}
+
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+
+    width: 270px;
+    height: 100vh;
+
+    padding: 25px 18px;
+
+    background-color: #5C1F1F;
+    color: #F3E8D8;
+
+    z-index: 1001;
+
+    overflow-y: auto;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/* SIDEBAR TERBUKA */
+.sidebar.active {
+    transform: translateX(0);
+}
+
+
+/* =================================
+   JUDUL SIDEBAR
+================================= */
+
+.sidebar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+
+    border-bottom: 1px solid rgba(243, 232, 216, 0.3);
+}
+
+.sidebar-heading h3 {
+    color: #F3E8D8;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+
+/* =================================
+   TOMBOL TUTUP SIDEBAR
+================================= */
+
+.sidebar-close {
+    background: transparent;
+    border: none;
+
+    color: #F3E8D8;
+    font-size: 30px;
+
+    cursor: pointer;
+    line-height: 1;
+}
+
+.sidebar-close:hover {
+    color: #D8B78C;
+}
+
+
+/* =================================
+   MENU SIDEBAR
+================================= */
+
+.menu-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.menu-sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 13px 14px;
+
+    color: #F3E8D8;
+    text-decoration: none;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 14px;
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+.menu-sidebar a span {
+    width: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.menu-sidebar a:hover,
+.menu-sidebar a.active {
+    background-color: #854343;
+    color: #FFFFFF;
+}
+
+
+/* =================================
+   OVERLAY SIDEBAR
+================================= */
+
+.sidebar-overlay {
+    position: fixed;
+    inset: 0;
+
+    background-color: rgba(0, 0, 0, 0.45);
+
+    z-index: 1000;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: 0.3s;
+}
+
+/* OVERLAY AKTIF */
+.sidebar-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* =================================
+   PENCARIAN HEADER
+================================= */
+
+.pencarian-header {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.pencarian-header input {
+    width: 190px;
+
+    padding: 9px 13px;
+
+    border: 1px solid #D8B78C;
+    border-radius: 20px;
+
+    outline: none;
+
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.pencarian-header button {
+    padding: 9px 14px;
+
+    border: none;
+    border-radius: 20px;
+
+    background-color: #D8B78C;
+    color: #5C1F1F;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.pencarian-header button:hover {
+    background-color: #F3E8D8;
+}
+
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    .pencarian-header input {
+        width: 160px;
+    }
+
+}
+
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 650px) {
+
+    .menu-toggle {
+        font-size: 26px;
+    }
+
+    .pencarian-header {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .pencarian-header input {
+        width: 70%;
+    }
+
+    .sidebar {
+        width: 260px;
+    }
+
+}

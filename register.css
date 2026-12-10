@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(45, 15, 15, 0.55),
+            rgba(45, 15, 15, 0.65)
+        ),
+        url('https://i.pinimg.com/736x/b7/16/7e/b7167e267907fee2925040787636604c.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.register-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.register-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+
+    background: rgba(239, 227, 208, 0.20);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 18px;
+
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.3);
+
+    color: #fff4e5;
+    text-align: center;
+}
+
+.register-box h1 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin-bottom: 12px;
+    color: #fff0d8;
+}
+
+.register-box p {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, 0.18);
+    color: white;
+    outline: none;
+}
+
+.form-group input::placeholder {
+    color: #f0e1d1;
+}
+
+.register-box button {
+    width: 100%;
+    padding: 13px;
+
+    background: #5c1f1f;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-box button:hover {
+    background: #7b3030;
+}
+
+.login-text {
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.login-text a {
+    color: #ffe0b8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}

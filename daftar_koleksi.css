@@ -1,0 +1,228 @@
+
+/* ===== HALAMAN DAFTAR KOLEKSI ===== */
+
+.konten-daftar {
+    min-height: 80vh;
+    padding: 45px 7%;
+    background-color: #F3E4CE;
+}
+
+/* Judul halaman */
+
+.judul-daftar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #5C1F1F;
+}
+
+.judul-daftar h1 {
+    margin: 0 0 8px;
+    color: #5C1F1F;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.judul-daftar p {
+    margin: 0;
+    color: #765D4D;
+}
+
+/* Tombol tambah */
+
+.tombol-tambah {
+    display: inline-block;
+    padding: 13px 20px;
+    background-color: #5C1F1F;
+    color: #FFF9F0;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.tombol-tambah:hover {
+    background-color: #783333;
+}
+
+/* Panel tabel */
+
+.panel-daftar {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 28px;
+    background-color: #FFF9F0;
+    border: 1px solid #D9C3A9;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(92, 31, 31, 0.08);
+}
+
+/* Pencarian */
+
+.form-cari {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-bottom: 25px;
+    order: 1;
+}
+
+.form-cari input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 15px;
+    border: 1px solid #CDB9A3;
+    border-radius: 7px;
+    background-color: #FFFCF7;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 14px;
+}
+
+.form-cari input:focus {
+    outline: none;
+    border-color: #5C1F1F;
+}
+
+.form-cari button,
+.tombol-reset {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.form-cari button {
+    background-color: #5C1F1F;
+    color: white;
+}
+
+.form-cari button:hover {
+    background-color: #783333;
+}
+
+.tombol-reset {
+    background-color: #E8D0B7;
+    color: #5C1F1F;
+}
+
+/* Tabel koleksi */
+
+.tabel-wrapper {
+    order: 2;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabel-koleksi {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFCF7;
+    color: #40332B;
+}
+
+.tabel-koleksi th {
+    padding: 15px 12px;
+    background-color: #5C1F1F;
+    color: #FFF9F0;
+    text-align: left;
+    font-size: 14px;
+}
+
+.tabel-koleksi td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #E4D4C1;
+    font-size: 14px;
+}
+
+.tabel-koleksi tbody tr:nth-child(even) {
+    background-color: #F8EDE0;
+}
+
+.tabel-koleksi tbody tr:hover {
+    background-color: #F0DFCC;
+}
+
+/* Tombol aksi */
+
+.aksi-tabel {
+    white-space: nowrap;
+}
+
+.tombol-edit,
+.tombol-hapus {
+    display: inline-block;
+    padding: 7px 11px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.tombol-edit {
+    background-color: #E8D0B7;
+    color: #5C1F1F;
+}
+
+.tombol-hapus {
+    background-color: #5C1F1F;
+    color: white;
+    margin-left: 4px;
+}
+
+.tombol-edit:hover {
+    background-color: #DCC0A3;
+}
+
+.tombol-hapus:hover {
+    background-color: #783333;
+}
+
+/* Data kosong */
+
+.data-kosong {
+    padding: 25px !important;
+    text-align: center;
+    color: #765D4D;
+}
+
+/* Tampilan responsif */
+
+@media (max-width: 700px) {
+    .konten-daftar {
+        padding: 30px 5%;
+    }
+
+    .judul-daftar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .judul-daftar h1 {
+        font-size: 25px;
+    }
+
+    .panel-daftar {
+        padding: 18px;
+    }
+
+    .form-cari {
+        flex-wrap: wrap;
+    }
+
+    .form-cari input {
+        flex-basis: 100%;
+    }
+
+    .tabel-koleksi {
+        min-width: 750px;
+    }
+}
